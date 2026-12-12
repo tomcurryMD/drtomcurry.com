@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 390" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f1f4f7" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#dce4ec"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#9a7781" stop-opacity=".36"/>
+      <stop offset=".45" stop-color="#758da6" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#355878" stop-opacity=".45"/>
+    </linearGradient>
+    <path id="line" d="M-100 225 C410 530 870 380 1110 232 S1520 114 1700 -40"/>
+    <path id="fold" d="M-100 325 C550 190 695 535 1240 260 Q1530 90 1700 200"/>
+  </defs>
+  <path fill="url(#wash)" d="M-100 225 C410 530 870 380 1110 232 S1520 114 1700 -40 V400H-100Z"/>
+  <g stroke="url(#ink)" stroke-width=".85">
+    <use href="#line" transform="translate(0 0) skewY(0.00)"/>
+    <use href="#line" transform="translate(0 6) skewY(-0.14)"/>
+    <use href="#line" transform="translate(0 12) skewY(-0.28)"/>
+    <use href="#line" transform="translate(0 18) skewY(-0.42)"/>
+    <use href="#line" transform="translate(0 24) skewY(-0.56)"/>
+    <use href="#line" transform="translate(0 30) skewY(-0.70)"/>
+    <use href="#line" transform="translate(0 36) skewY(-0.84)"/>
+    <use href="#line" transform="translate(0 42) skewY(-0.98)"/>
+    <use href="#line" transform="translate(0 48) skewY(-1.12)"/>
+    <use href="#line" transform="translate(0 54) skewY(-1.26)"/>
+    <use href="#line" transform="translate(0 60) skewY(-1.40)"/>
+    <use href="#line" transform="translate(0 66) skewY(-1.54)"/>
+    <use href="#line" transform="translate(0 72) skewY(-1.68)"/>
+    <use href="#line" transform="translate(0 78) skewY(-1.82)"/>
+    <use href="#line" transform="translate(0 84) skewY(-1.96)"/>
+    <use href="#line" transform="translate(0 90) skewY(-2.10)"/>
+    <use href="#line" transform="translate(0 96) skewY(-2.24)"/>
+    <use href="#line" transform="translate(0 102) skewY(-2.38)"/>
+    <use href="#line" transform="translate(0 108) skewY(-2.52)"/>
+    <use href="#line" transform="translate(0 114) skewY(-2.66)"/>
+    <use href="#line" transform="translate(0 120) skewY(-2.80)"/>
+    <use href="#line" transform="translate(0 126) skewY(-2.94)"/>
+    <use href="#line" transform="translate(0 132) skewY(-3.08)"/>
+    <use href="#line" transform="translate(0 138) skewY(-3.22)"/>
+    <use href="#line" transform="translate(0 144) skewY(-3.36)"/>
+    <use href="#line" transform="translate(0 150) skewY(-3.50)"/>
+    <use href="#line" transform="translate(0 156) skewY(-3.64)"/>
+    <use href="#line" transform="translate(0 162) skewY(-3.78)"/>
+    <use href="#line" transform="translate(0 168) skewY(-3.92)"/>
+    <use href="#line" transform="translate(0 174) skewY(-4.06)"/>
+    <use href="#line" transform="translate(0 180) skewY(-4.20)"/>
+    <use href="#line" transform="translate(0 186) skewY(-4.34)"/>
+    <use href="#line" transform="translate(0 192) skewY(-4.48)"/>
+    <use href="#line" transform="translate(0 198) skewY(-4.62)"/>
+    <use href="#line" transform="translate(0 204) skewY(-4.76)"/>
+    <use href="#line" transform="translate(0 210) skewY(-4.90)"/>
+    <use href="#line" transform="translate(0 216) skewY(-5.04)"/>
+    <use href="#line" transform="translate(0 222) skewY(-5.18)"/>
+    <use href="#line" transform="translate(0 228) skewY(-5.32)"/>
+    <use href="#line" transform="translate(0 234) skewY(-5.46)"/>
+    <use href="#line" transform="translate(0 240) skewY(-5.60)"/>
+    <use href="#line" transform="translate(0 246) skewY(-5.74)"/>
+    <use href="#line" transform="translate(0 252) skewY(-5.88)"/>
+    <use href="#line" transform="translate(0 258) skewY(-6.02)"/>
+    <use href="#line" transform="translate(0 264) skewY(-6.16)"/>
+    <use href="#line" transform="translate(0 270) skewY(-6.30)"/>
+    <use href="#line" transform="translate(0 276) skewY(-6.44)"/>
+    <use href="#line" transform="translate(0 282) skewY(-6.58)"/>
+    <use href="#line" transform="translate(0 288) skewY(-6.72)"/>
+    <use href="#line" transform="translate(0 294) skewY(-6.86)"/>
+  </g>
+  <g stroke="url(#ink)" stroke-width=".75">
+    <use href="#fold" y="0"/>
+    <use href="#fold" y="4"/>
+    <use href="#fold" y="8"/>
+    <use href="#fold" y="12"/>
+    <use href="#fold" y="16"/>
+    <use href="#fold" y="20"/>
+    <use href="#fold" y="24"/>
+    <use href="#fold" y="28"/>
+    <use href="#fold" y="32"/>
+    <use href="#fold" y="36"/>
+    <use href="#fold" y="40"/>
+    <use href="#fold" y="44"/>
+    <use href="#fold" y="48"/>
+    <use href="#fold" y="52"/>
+    <use href="#fold" y="56"/>
+    <use href="#fold" y="60"/>
+    <use href="#fold" y="64"/>
+    <use href="#fold" y="68"/>
+    <use href="#fold" y="72"/>
+    <use href="#fold" y="76"/>
+    <use href="#fold" y="80"/>
+    <use href="#fold" y="84"/>
+    <use href="#fold" y="88"/>
+    <use href="#fold" y="92"/>
+    <use href="#fold" y="96"/>
+    <use href="#fold" y="100"/>
+    <use href="#fold" y="104"/>
+    <use href="#fold" y="108"/>
+    <use href="#fold" y="112"/>
+    <use href="#fold" y="116"/>
+    <use href="#fold" y="120"/>
+    <use href="#fold" y="124"/>
+    <use href="#fold" y="128"/>
+    <use href="#fold" y="132"/>
+  </g>
+</svg>
