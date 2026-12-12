@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TC">
-  <rect width="64" height="64" rx="12" fill="#0F1D33"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="500" fill="#ffffff" letter-spacing="1">TC</text>
-  <rect x="20" y="49" width="24" height="2.5" rx="1.25" fill="#AEB6C2"/>
+<svg viewBox="0 0 66 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#14645f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 31 18 13 23 19M12 31 33 4 50 26M41 14 46 9 63 31M26 14 32 17 37 13"/>
+    <path d="M3 37Q17 31 33 36T63 35M14 43Q22 40 33 43T52 43"/>
+  </g>
 </svg>
