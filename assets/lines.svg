@@ -5,7 +5,7 @@
       <stop offset="1" stop-color="#dce4ec"/>
     </linearGradient>
     <linearGradient id="ink">
-      <stop stop-color="#9a7781" stop-opacity=".36"/>
+      <stop stop-color="#7389a0" stop-opacity=".36"/>
       <stop offset=".45" stop-color="#758da6" stop-opacity=".24"/>
       <stop offset="1" stop-color="#355878" stop-opacity=".45"/>
     </linearGradient>
